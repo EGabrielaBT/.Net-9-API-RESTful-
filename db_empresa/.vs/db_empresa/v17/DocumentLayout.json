@@ -1,0 +1,35 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\GABRIELA\\Desktop\\ApiEmpresa\\db_empresa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4C1A031-87CA-6910-40EA-43E93626BBDB}|db_empresa.ssmssqlproj|C:\\Users\\GABRIELA\\Desktop\\ApiEmpresa\\db_empresa\\SQLQuery1.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "RelativeMoniker": "D:0:0:{B4C1A031-87CA-6910-40EA-43E93626BBDB}|db_empresa.ssmssqlproj|solutionrelative:SQLQuery1.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SQLQuery1.sql - no conectado",
+              "DocumentMoniker": "C:\\Users\\GABRIELA\\Desktop\\ApiEmpresa\\db_empresa\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "SQLQuery1.sql",
+              "ToolTip": "SQLQuery1.sql - no conectado",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-21T05:20:51.323Z",
+              "EditorCaption": " - no conectado"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
